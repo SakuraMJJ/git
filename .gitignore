@@ -1,0 +1,49 @@
+# Local environment and secrets
+.env
+*.env
+website/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+website/.venv/
+
+# Flask/local runtime files
+instance/
+website/instance/
+*.log
+
+# User/runtime databases
+DataBase/db/member.db
+DataBase/db/member.db-*
+
+# Local mapping review outputs
+mapping/
+
+# Local reference materials
+website/reference/
+
+# Keep README only at repository root
+DataBase/README.md
+website/README.md
+
+# IDE/editor metadata
+.idea/
+.vscode/
+
+# Codex/local agent metadata
+.agents/
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,177 @@
+OGE/GEE operator class extraction
+Generated at: 2026-08-05T20:19:45
+
+GEE API classes: 63
+class_name	operator_count
+ee.Geometry	383
+ee.Image	230
+ee.Array	117
+ee.Number	92
+ee.ImageCollection	80
+ee.FeatureCollection	63
+ee.Reducer	61
+ee.Algorithms	45
+ee.List	45
+ee.Feature	43
+ee.data	42
+ee.Filter	41
+ui.Map	34
+ui.Map.DrawingTools	30
+Map	26
+ee.Dictionary	23
+ee.Kernel	22
+ee.String	20
+ee.Classifier	18
+ee.Date	17
+ui.Chart	15
+ui.Map.GeometryLayer	15
+ui.Slider	15
+ee.PixelType	14
+ui.DateSlider	14
+ui.Map.Cloudstoragelayer	14
+ui.SplitPanel	13
+ui.Select	11
+ee.DateRange	10
+ui.Button	10
+ui.Checkbox	10
+ui.Map.Featureviewlayer	10
+ui.Map.Layer	10
+ui.Textbox	10
+ui.Chart.image	9
+ui.Map.Linker	9
+ui.Panel	9
+ui.data.ActiveList	9
+ui.root	9
+ee.ConfusionMatrix	8
+ee.Projection	8
+ui.Label	8
+ui.Thumbnail	8
+ui.util	8
+ee.Clusterer	7
+ee.Join	7
+ee.Terrain	6
+Export.table	5
+ee	4
+ui.Chart.feature	4
+ee.Blob	3
+ee.Model	3
+Export.image	3
+Global	3
+Export.video	2
+ui.Panel.Layout	2
+ui.data	2
+ui.data.Activedictionary	2
+ui.url	2
+ee.ErrorMargin	1
+Export.classifier	1
+Export.map	1
+ui.Chart.array	1
+
+GEE Code Editor classes: 30
+class_name	operator_count
+ui.Map	34
+ui.Map.DrawingTools	30
+Map	26
+ui.Chart	15
+ui.Map.GeometryLayer	15
+ui.Slider	15
+ui.DateSlider	14
+ui.Map.Cloudstoragelayer	14
+ui.SplitPanel	13
+ui.Select	11
+ui.Button	10
+ui.Checkbox	10
+ui.Map.Featureviewlayer	10
+ui.Map.Layer	10
+ui.Textbox	10
+ui.Chart.image	9
+ui.Map.Linker	9
+ui.Panel	9
+ui.data.ActiveList	9
+ui.root	9
+ui.Label	8
+ui.Thumbnail	8
+ui.util	8
+ui.Chart.feature	4
+Global	3
+ui.Panel.Layout	2
+ui.data	2
+ui.data.Activedictionary	2
+ui.url	2
+ui.Chart.array	1
+
+OGE operator name-prefix classes: 30
+oge_class_prefix	operator_count
+Coverage	242
+FeatureCollection	126
+Feature	44
+Kernel	22
+Geometry	7
+SpatialStats.BasicStatistics	5
+SpatialStats.STCorrelations.SpatialAutoCorrelation	5
+CoverageCollection	4
+SpatialStats.STSampling	4
+SpatialStats.SpatialHeterogeneity	4
+SpatialStats.GWModels	3
+SpatialStats.GWModels.GWRbasic	3
+SpatialStats.SpatialInterpolation.SplineInterpolation	2
+SpatialStats.SpatialInterpolation	2
+SpatialStats.GWModels.GTWR	2
+Service	1
+MLmodel	1
+SpatialStats.SpatialRegression.PoissonRegression	1
+SpatialStats.SpatialRegression.LogisticRegression	1
+SpatialStats.SpatialRegression.SpatialLagModel	1
+SpatialStats.SpatialRegression.SpatialErrorModel	1
+SpatialStats.SpatialRegression.SpatialDurbinModel	1
+SpatialStats.SpatialRegression.LinearRegression	1
+SpatialStats.STCorrelations.TemporalAutoCorrelation	1
+SpatialStats.STCorrelations.CorrelationAnalysis	1
+SpatialStats.SpatialInterpolation.LinearInterpolation	1
+SpatialStats.SpatialInterpolation.IDW	1
+SpatialStats.SpatialInterpolation.NearestNeighbourInterpolation	1
+SpatialStats.GWModels.GWRGeneralized	1
+SpatialStats.GWModels.GWDA	1
+
+OGE definitionJson types: 40
+type	input_count	output_count
+Any	2	0
+Any*	1	0
+Band	9	0
+Boolean	67	0
+Coverage	292	210
+Coverage1	1	0
+CoverageCollection	8	3
+DataFrame	37	0
+Dictionary	1	0
+Double	264	2
+Feature	64	34
+FeatureCollection	139	133
+Float	43	0
+Geometry	6	8
+Int	210	0
+Integer	31	3
+Kernel	5	22
+List<(Double,Double,Double)>	1	0
+List<Coverage>	1	0
+List<Double>	2	0
+List<List<Double>>	3	0
+List<Object>	1	0
+List<Short>	1	0
+List<String>	21	0
+List[Any]	9	0
+List[Double]	3	0
+List[Int]	1	0
+List[String]	20	0
+Long	17	1
+MLmodel	3	14
+Number	0	6
+OGEGeometry	2	1
+Object	9	0
+Option[Boolean]	1	0
+Sheet	0	3
+String	502	57
+Stringe	1	0
+Unit	1	0
+mutable.Map[String, Any]	1	0
+void	0	1

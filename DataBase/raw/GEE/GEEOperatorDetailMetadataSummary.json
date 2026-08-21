@@ -1,0 +1,38 @@
+{
+  "operatorCount": 1747,
+  "operatorCountByScope": {
+    "Client Libraries": 1425,
+    "Code Editor": 322
+  },
+  "classCountByScope": {
+    "Client Libraries": 33,
+    "Code Editor": 30
+  },
+  "failedCount": 0,
+  "fieldCounts": {
+    "arguments": 1684,
+    "className": 1747,
+    "description": 1747,
+    "examples": 821,
+    "fullName": 1747,
+    "id": 1747,
+    "lastUpdated": 1747,
+    "linkText": 1747,
+    "methodName": 1747,
+    "order": 1747,
+    "organization": 1747,
+    "returns": 1663,
+    "scope": 1747,
+    "slug": 1747,
+    "source": 1747,
+    "tables": 1747,
+    "title": 1747,
+    "url": 1747,
+    "usage": 1747
+  },
+  "tableHeaderCounts": {
+    "Usage | Returns": 1747,
+    "Argument | Type | Details": 1684,
+    "": 16
+  }
+}

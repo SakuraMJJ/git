@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-08-05T20:58:39",
+  "source_reports": [
+    "C:\\Users\\Lenovo\\Desktop\\Engine\\mapping\\gee_oge_review\\GEE_OGE完整实现状态报告(1).md",
+    "C:\\Users\\Lenovo\\Desktop\\Engine\\mapping\\gee_oge_review\\GEE_OGE与完整报告差异说明.md"
+  ],
+  "candidate_counts": {
+    "direct_green_from_status_report": 40,
+    "direct_overrides_from_diff_report": 7,
+    "native_python_from_status_report": 96
+  },
+  "insertable_rows": 127,
+  "skipped_duplicate_lower_priority": [
+    {
+      "gee_api": "ee.FeatureCollection.map",
+      "skipped_mapping_type": "native_python",
+      "kept_mapping_type": "one_to_one"
+    },
+    {
+      "gee_api": "ee.FeatureCollection.toList",
+      "skipped_mapping_type": "native_python",
+      "kept_mapping_type": "one_to_one"
+    }
+  ],
+  "skipped_uncertain_oge_apis": [
+    "Coverage.svmClassificationBySAGA",
+    "Coverage.unmask",
+    "List Declaration",
+    "List Sequence"
+  ],
+  "explicitly_skipped_gee_apis": [
+    "ee.FeatureCollection.fromFeatures"
+  ],
+  "gee_api_aliases": {
+    "ee.Feature.contained": "ee.Feature.containedIn"
+  },
+  "oge_api_aliases": {
+    "Feature.contained": "Feature.containedIn"
+  },
+  "missing_gee_api_rows": [
+    {
+      "gee_api": "ee.Date.dayOfYear",
+      "gee_lookup_name": "ee.Date.dayOfYear",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.Date.subtract",
+      "gee_lookup_name": "ee.Date.subtract",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.Dictionary.toList",
+      "gee_lookup_name": "ee.Dictionary.toList",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.FeatureCollection.random",
+      "gee_lookup_name": "ee.FeatureCollection.random",
+      "oge_api": "FeatureCollection.random",
+      "mapping_type": "one_to_one"
+    },
+    {
+      "gee_api": "ee.Filter.stringEquals",
+      "gee_lookup_name": "ee.Filter.stringEquals",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.Image.argmax",
+      "gee_lookup_name": "ee.Image.argmax",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.Image.argmin",
+      "gee_lookup_name": "ee.Image.argmin",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.List.group",
+      "gee_lookup_name": "ee.List.group",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.String.format",
+      "gee_lookup_name": "ee.String.format",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    },
+    {
+      "gee_api": "ee.batch.Export.table.toCloudStorage",
+      "gee_lookup_name": "ee.batch.Export.table.toCloudStorage",
+      "oge_api": null,
+      "mapping_type": "native_python"
+    }
+  ],
+  "missing_oge_api_rows": [
+    {
+      "gee_api": "ee.FeatureCollection.first",
+      "oge_api": "FeatureCollection.first",
+      "oge_lookup_name": "FeatureCollection.first",
+      "mapping_type": "one_to_one"
+    },
+    {
+      "gee_api": "ee.FeatureCollection.toList",
+      "oge_api": "FeatureCollection.toList",
+      "oge_lookup_name": "FeatureCollection.toList",
+      "mapping_type": "one_to_one"
+    },
+    {
+      "gee_api": "ee.Image.select",
+      "oge_api": "Coverage.select",
+      "oge_lookup_name": "Coverage.select",
+      "mapping_type": "one_to_one"
+    },
+    {
+      "gee_api": "ee.Terrain.hillshade",
+      "oge_api": "Coverage.terrShade",
+      "oge_lookup_name": "Coverage.terrShade",
+      "mapping_type": "one_to_one"
+    }
+  ],
+  "operator_mapping_columns_written": [
+    "gee_api_id",
+    "oge_api_id",
+    "mapping_type"
+  ],
+  "operator_mapping_columns_left_empty": [
+    "combo_steps",
+    "native_python_code",
+    "confidence",
+    "llm_judge_detail",
+    "review_comment"
+  ],
+  "dry_run": false,
+  "inserted_rows": 127
+}
