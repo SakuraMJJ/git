@@ -22,8 +22,7 @@ instance/
 website/instance/
 *.log
 
-# User/runtime databases
-DataBase/db/member.db
+# SQLite runtime sidecar files
 DataBase/db/member.db-*
 
 # Local mapping review outputs
